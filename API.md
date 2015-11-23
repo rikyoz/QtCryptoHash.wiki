@@ -38,34 +38,33 @@ Currently **Tiger-192**, **RipeMD-160** and **Whirlpool** are supported.
 
 ## Member Function Documentation
 
-#### QCryptoHash::QCryptoHash( Algorithm method )
-
+#### QCryptoHash::QCryptoHash( [Algorithm](#enum-qcryptohashalgorithm) method )
 Constructs an object that can be used to create a cryptographic hash from data using method.
 
+<br/>
 #### QCryptoHash::~QCryptoHash()
-
 Destroys the object.
 
+<br/>
 #### void QCryptoHash::addData( const char * data, int length )
-
 Adds the first length chars of data to the cryptographic hash.
 
-#### void QCryptoHash::addData( const QByteArray & data )
-
+<br/>
+#### void QCryptoHash::addData( const [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) & data )
 This function overloads addData().
 
-#### bool QCryptoHash::addData( QIODevice * device )
+<br/>
+#### bool QCryptoHash::addData( [QIODevice](http://doc.qt.io/qt-5/qiodevice.html) * device )
+Reads the data from the open [QIODevice](http://doc.qt.io/qt-5/qiodevice.html) device until it ends and hashes it. Returns true if reading was successful.
 
-Reads the data from the open QIODevice device until it ends and hashes it. Returns true if reading was successful.
-
+<br/>
 #### void QCryptoHash::reset()
-
 Resets the object.
 
-#### QByteArray QCryptoHash::result() const
-
+<br/>
+#### [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) QCryptoHash::result() const
 Returns the final hash value.
 
-#### [static] QByteArray QCryptoHash::hash( const QByteArray & data, Algorithm method )
-
+<br/>
+#### [static] [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) QCryptoHash::hash( const [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) & data, [Algorithm](#enum-qcryptohashalgorithm) method )
 Returns the hash of data using method.

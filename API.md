@@ -7,25 +7,25 @@ Currently **Tiger-192**, **RipeMD-160** and **Whirlpool** are supported.
 ## List of all members
 
 ### Public Types
-| Type | Name                                   |
-|-----:|----------------------------------------|
+| Type | Name                                                                 |
+|-----:|----------------------------------------------------------------------|
 | enum | [Algorithm](#enum-qcryptohashalgorithm) { TIGER, RMD160, WHIRLPOOL } |
 
 ### Public Members
-|Return Type | Name                                                                                              |
-|-----------:|---------------------------------------------------------------------------------------------------|
-|            | [QCryptoHash](#qcryptohashqcryptohash-algorithm-method-)( Algorithm method )                      |
-|            | [~QCryptoHash](#qcryptohashqcryptohash)()                                                         |
-|void        | [addData](#void-qcryptohashadddata-const-char--data-int-length-)( const char * data, int length ) |
-|void        | [addData](#void-qcryptohashadddata-const-qbytearray--data-)( const QByteArray & data )            |
-|bool        | [addData](#bool-qcryptohashadddata-qiodevice--device-)( QIODevice * device )                      |
-|void        | [reset](#void-qcryptohashreset)()                                                                 |
-|QByteArray  | [result](#qbytearray-qcryptohashresult-const)() const                                             |
+| Return Type | Name                                                                                              |
+|------------:|---------------------------------------------------------------------------------------------------|
+|             | [QCryptoHash](#qcryptohashqcryptohash-algorithm-method-)( Algorithm method )                      |
+|             | [~QCryptoHash](#qcryptohashqcryptohash)()                                                         |
+| void        | [addData](#void-qcryptohashadddata-const-char--data-int-length-)( const char * data, int length ) |
+| void        | [addData](#void-qcryptohashadddata-const-qbytearray--data-)( const QByteArray & data )            |
+| bool        | [addData](#bool-qcryptohashadddata-qiodevice--device-)( QIODevice * device )                      |
+| void        | [reset](#void-qcryptohashreset)()                                                                 |
+| QByteArray  | [result](#qbytearray-qcryptohashresult-const)() const                                             |
 
 ### Static Public Members
-|Return Type | Name                                              |
-|-----------:|---------------------------------------------------|
-| QByteArray | [hash](#static-qbytearray-qcryptohashhash-const-qbytearray--data-algorithm-method-)( const QByteArray & data, Algorithm method ) |
+| Return Type | Name                                              |
+|------------:|---------------------------------------------------|
+| QByteArray  | [hash](#static-qbytearray-qcryptohashhash-const-qbytearray--data-algorithm-method-)( const QByteArray & data, Algorithm method ) |
 
 ## Member Type Documentation
 

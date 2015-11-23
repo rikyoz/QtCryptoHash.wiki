@@ -50,21 +50,21 @@ Destroys the object.
 Adds the first length chars of data to the cryptographic hash.
 
 <br/>
-#### void QCryptoHash::addData( const [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) & data )
+#### void QCryptoHash::addData( const <a href="http://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> & data )
 This function overloads addData().
 
 <br/>
-#### bool QCryptoHash::addData( [QIODevice](http://doc.qt.io/qt-5/qiodevice.html) * device )
-Reads the data from the open [QIODevice](http://doc.qt.io/qt-5/qiodevice.html) device until it ends and hashes it. Returns true if reading was successful.
+#### bool QCryptoHash::addData( <a href="http://doc.qt.io/qt-5/qiodevice.html" target="_blank">QIODevice</a> * device )
+Reads the data from the open <a href="http://doc.qt.io/qt-5/qiodevice.html" target="_blank">QIODevice</a> device until it ends and hashes it. Returns true if reading was successful.
 
 <br/>
 #### void QCryptoHash::reset()
 Resets the object.
 
 <br/>
-#### [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) QCryptoHash::result() const
+#### <a href="http://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> QCryptoHash::result() const
 Returns the final hash value.
 
 <br/>
-#### [static] [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) QCryptoHash::hash( const [QByteArray](http://doc.qt.io/qt-5/qbytearray.html) & data, [Algorithm](#enum-qcryptohashalgorithm) method )
+#### [static] <a href="http://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> QCryptoHash::hash( const <a href="http://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> & data, [Algorithm](#enum-qcryptohashalgorithm) method )
 Returns the hash of data using method.

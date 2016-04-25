@@ -1,5 +1,3 @@
-# QCryptoHash Class
-
 The **QCryptoHash** class provides a way to generate cryptographic hashes. It can be used to generate cryptographic hashes of binary or text data.
 
 Currently **Tiger-192**, **RipeMD-160** and **Whirlpool** are supported.

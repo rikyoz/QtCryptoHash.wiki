@@ -10,4 +10,4 @@
 
 ## API Reference
 
-- [[QCryptoHash]]
+- [[QCryptoHash class]]

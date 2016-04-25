@@ -7,4 +7,4 @@
 + Supports **MSVC**, **MinGW**, **GCC** and **Clang**
 
 ## API
-For a full description of the API that QtCryptoHash offers, see the [API](./API) wiki.
+For a full description of the API that QtCryptoHash offers, see the [API Rereference](./QtCryptoHash).

@@ -4,10 +4,10 @@
 - [[Requirements]]
 - [[License]]
 
-## Getting Started
+### Getting Started
 
 - [[Building]]
 
-## API Reference
+### API Reference
 
 - [[QCryptoHash class]]

@@ -64,11 +64,11 @@ Adds the first *length* chars of *data* to the cryptographic hash.
 
 <br/>
 #### void [QCryptoHash](./QCryptoHash)::addData( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data )
-Adds the byte array of data to the cryptographic hash.
+Adds the bytes of *data* to the cryptographic hash.
 
 <br/>
 #### bool [QCryptoHash](./QCryptoHash)::addData( <a href="https://doc.qt.io/qt-5/qiodevice.html" target="_blank">QIODevice</a> *device )
-Reads the data from the open QIODevice device until it ends and hashes it.
+Reads the data from the open QIODevice *device* until it ends and hashes it.
 
 Returns true if reading was successful. 
 

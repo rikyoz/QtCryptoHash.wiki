@@ -6,6 +6,7 @@
 
 ### Getting Started
 
+- [[Usage]]
 - [[Building]]
 
 ### API Reference

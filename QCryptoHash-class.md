@@ -28,7 +28,7 @@ It can be used to generate cryptographic hashes of binary or text data.
 ### Static Public Members
 | Return type | Name     |
 |------------:|----------|
-| QByteArray | [hash](#qbytearray-qcryptohashhash-const-qbytearray-data-algorithm-method-)( const QByteArray &data, Algorithm method ) |
+| QByteArray | [hash](#static-qbytearray-qcryptohashhash-const-qbytearray-data-algorithm-method-)( const QByteArray &data, Algorithm method ) |
 
 
 ## Member Type Documentation
@@ -77,7 +77,7 @@ Returns true if reading was successful.
 Returns the final hash value. 
 
 <br/>
-#### QByteArray [QCryptoHash](./QCryptoHash)::hash( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data, [Algorithm](./QCryptoHash) method )
+#### [static] <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> [QCryptoHash](./QCryptoHash)::hash( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data, [Algorithm](./QCryptoHash) method )
 Returns the hash of *data* using *method*. 
 
 <br/>

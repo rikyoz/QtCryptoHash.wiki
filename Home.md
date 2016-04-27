@@ -1,4 +1,4 @@
-**QtCryptoHash** is a lightweight Qt C++ library providing a way to calculate some cryptographic hashes not supported by the *QCryptographicHash* class of the Qt library.
+**QtCryptoHash** is a lightweight Qt C++ library providing a way to calculate some of the cryptographic hashes not supported by the *QCryptographicHash* class of the Qt library.
 
 ## Features
 + Supports **Tiger-192**, **RipeMD-160** and **Whirlpool** algorithms

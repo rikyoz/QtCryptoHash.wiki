@@ -17,18 +17,18 @@ It can be used to generate cryptographic hashes of binary or text data.
 ### Public Members
 | Return type | Name     |
 |------------:|----------|
-|  | [QCryptoHash](#qcryptohash-algorithm-method-)( Algorithm method ) |
-|  | [~QCryptoHash](#qcryptohash)() |
-| void | [reset](#void-reset)() |
-| void | [addData](#void-adddata-const-char-data-int-length-)( const char *data, int length ) |
-| void | [addData](#void-adddata-const-qbytearray-data-)( const QByteArray &data ) |
-| bool | [addData](#bool-adddata-qiodevice-device-)( QIODevice *device ) |
-| QByteArray | [result](#qbytearray-result-const)() const  |
+|  | [QCryptoHash](#qcryptohashqcryptohash-algorithm-method-)( Algorithm method ) |
+|  | [~QCryptoHash](#qcryptohashqcryptohash)() |
+| void | [reset](#void-qcryptohashreset)() |
+| void | [addData](#void-qcryptohashadddata-const-char-data-int-length-)( const char *data, int length ) |
+| void | [addData](#void-qcryptohashadddata-const-qbytearray-data-)( const QByteArray &data ) |
+| bool | [addData](#bool-qcryptohashadddata-qiodevice-device-)( QIODevice *device ) |
+| QByteArray | [result](#qbytearray-qcryptohashresult-const)() const  |
 
 ### Static Public Members
 | Return type | Name     |
 |------------:|----------|
-| QByteArray | [hash](#static-qbytearray-hash-const-qbytearray-data-algorithm-method-)( const QByteArray &data, Algorithm method ) |
+| QByteArray | [hash](#qbytearray-qcryptohashhash-const-qbytearray-data-algorithm-method-)( const QByteArray &data, Algorithm method ) |
 
 
 ## Member Type Documentation
@@ -47,37 +47,37 @@ The Algorithm enum specifies the hashing algorithms supported by QCryptoHash.
 
 ## Member Function Documentation
 
-#### [QCryptoHash](./QCryptoHash)( [Algorithm](./[QCryptoHash](./QCryptoHash)) method )
+####  [QCryptoHash](./QCryptoHash)::[QCryptoHash](./QCryptoHash)( [Algorithm](./QCryptoHash) method )
 Constructs an object that can be used to create a cryptographic hash from data using *method*.
 
 <br/>
-#### ~[QCryptoHash](./QCryptoHash)()
+####  [QCryptoHash](./QCryptoHash)::~[QCryptoHash](./QCryptoHash)()
 Destroys the object.
 
 <br/>
-#### void reset()
+#### void [QCryptoHash](./QCryptoHash)::reset()
 Resets the object.
 
 <br/>
-#### void addData( const char *data, int length )
+#### void [QCryptoHash](./QCryptoHash)::addData( const char *data, int length )
 Adds the first *length* chars of *data* to the cryptographic hash.
 
 <br/>
-#### void addData( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data )
+#### void [QCryptoHash](./QCryptoHash)::addData( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data )
 Adds the byte array of data to the cryptographic hash.
 
 <br/>
-#### bool addData( <a href="https://doc.qt.io/qt-5/qiodevice.html" target="_blank">QIODevice</a> *device )
+#### bool [QCryptoHash](./QCryptoHash)::addData( <a href="https://doc.qt.io/qt-5/qiodevice.html" target="_blank">QIODevice</a> *device )
 Reads the data from the open QIODevice device until it ends and hashes it.
 
 Returns true if reading was successful. 
 
 <br/>
-#### QByteArray result() const 
+#### QByteArray [QCryptoHash](./QCryptoHash)::result() const 
 Returns the final hash value. 
 
 <br/>
-#### [static] <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> hash( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data, [Algorithm](./[QCryptoHash](./QCryptoHash)) method )
+#### QByteArray [QCryptoHash](./QCryptoHash)::hash( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data, [Algorithm](./QCryptoHash) method )
 Returns the hash of *data* using *method*. 
 
 <br/>

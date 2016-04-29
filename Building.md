@@ -24,7 +24,7 @@ In order to build QtCryptoHash using the `build.py` script, the compiler and qt 
       -d, --debug           compiles with debug symbols
       -s, --static          compiles as static library
 
-*Note*: before running this script, be sure that the target architecture of the compiler and the qt libraries is the same of the `-a` argument.
+*Note*: before running this script, be sure that the target architecture of the compiler and of the qt libraries is the same of the `-a` argument.
 
 ##### Example (DLL release, MSVC 2015 x64)
     set PATH=%PATH%;C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC;C:\path\to\qt\msvc\x64

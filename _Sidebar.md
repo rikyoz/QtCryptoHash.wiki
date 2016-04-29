@@ -1,7 +1,6 @@
 # QtCryptoHash
 
 - [[Home]]
-- [[Requirements]]
 - [[License]]
 
 ### Getting Started

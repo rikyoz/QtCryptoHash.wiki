@@ -5,7 +5,7 @@
 ### How to compile
 There are several ways to compile the QtCryptoHash library:
 + using QtCreator
-+ using the python script `build.py` (for the moment, it works only on Windows)
++ using the python script `build.py`
 + manually calling `qmake` and then the compiler (e.g. `make`, `nmake`, `mingw32-make`, etc...)
 
 #### Building with `build.py`
@@ -18,7 +18,7 @@ In order to build QtCryptoHash using the `build.py` script, the compiler and qt 
     optional arguments:
       -h, --help            shows this help message and exit
       -c {msvc,mingw}, --compiler {msvc,mingw}
-                        compiler to be used (default: msvc)
+                        compiler to be used (Windows only - default: msvc)
       -a {x64,x86}, --arch {x64,x86}
                         target architecture (default: x64)
       -d, --debug           compiles with debug symbols

@@ -51,32 +51,39 @@ The Algorithm enum specifies the hashing algorithms supported by QCryptoHash.
 Constructs an object that can be used to create a cryptographic hash from data using *method*.
 
 <br/>
+
 ####  [QCryptoHash](./QCryptoHash)::~[QCryptoHash](./QCryptoHash)()
 Destroys the object.
 
 <br/>
+
 #### void [QCryptoHash](./QCryptoHash)::reset()
 Resets the object.
 
 <br/>
+
 #### void [QCryptoHash](./QCryptoHash)::addData( const char *data, int length )
 Adds the first *length* chars of *data* to the cryptographic hash.
 
 <br/>
+
 #### void [QCryptoHash](./QCryptoHash)::addData( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data )
 Adds the bytes of *data* to the cryptographic hash.
 
 <br/>
+
 #### bool [QCryptoHash](./QCryptoHash)::addData( <a href="https://doc.qt.io/qt-5/qiodevice.html" target="_blank">QIODevice</a> *device )
 Reads the data from the open QIODevice *device* until it ends and hashes it.
 
 Returns true if reading was successful. 
 
 <br/>
+
 #### QByteArray [QCryptoHash](./QCryptoHash)::result() const 
 Returns the final hash value. 
 
 <br/>
+
 #### [static] <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> [QCryptoHash](./QCryptoHash)::hash( const <a href="https://doc.qt.io/qt-5/qbytearray.html" target="_blank">QByteArray</a> &data, [Algorithm](./QCryptoHash) method )
 Returns the hash of *data* using *method*. 
 
